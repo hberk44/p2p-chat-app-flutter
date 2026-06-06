@@ -19,5 +19,5 @@ Before running the application, ensure you have the following installed:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/p2p_chat_app.git](https://github.com/yourusername/p2p_chat_app.git)
+   git clone https://github.com/hberk44/p2p-chat-app-flutter.git
    cd p2p_chat_app
